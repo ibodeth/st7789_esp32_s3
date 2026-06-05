@@ -1,11 +1,32 @@
-Best working st7789 setup for esp32 s3
+# ST7789 ESP32-S3 Display Configuration Setup
 
-Download TFT_eSPI library in Arduino IDE and go to your Arduino library folder.Open TFT_eSPI folder.Change already existing User_Setup.h file with this.
+> **Note:** This is a lightweight hardware configuration setup for ESP32-S3 and ST7789 displays.
 
-You must connect your st7789 to this pins:
+This repository contains the optimal configuration header file (`User_Setup.h`) for interfacing ESP32-S3 microcontrollers with ST7789 TFT display controllers using the **TFT_eSPI** library.
 
-MOSI (SDA)	13	
-SCLK (SCL)	12
-DC (RS)	15
-RST (RES)	9	
-BL (Backlight)	14
+---
+
+## 🛠 Setup Instructions
+
+1. Install the **TFT_eSPI** library via the Arduino IDE Library Manager.
+2. Navigate to your local Arduino libraries folder and open the `TFT_eSPI` directory.
+3. Replace the default `User_Setup.h` file with the configuration provided in this repository.
+
+---
+
+## 🔌 GPIO Pin Connections
+
+Connect your ST7789 TFT display to the ESP32-S3 board using the following pin map:
+
+| Display Pin | ESP32-S3 GPIO | Function |
+|---|---|---|
+| **SDA (MOSI)** | `GPIO 13` | SPI Data |
+| **SCL (SCLK)** | `GPIO 12` | SPI Clock |
+| **RS (DC)** | `GPIO 15` | Data / Command Selection |
+| **RES (RST)** | `GPIO 9` | Reset |
+| **BL (Backlight)** | `GPIO 14` | Backlight control |
+
+---
+
+## License
+This project is licensed under the MIT License.
